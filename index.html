@@ -1,19 +1,33 @@
+<!-- 
+  **************************************************************************************************************************
+  ** PROJETO: Cuidados com Pets                                                                                           **
+  ** FICHEIRO: index.html                                                                                                 **
+  ** DESCRIÇÃO: Página principal do blog sobre cuidados com cachorros.                                                    **
+  ** AUTOR: Pedro Zeferino da Silva                                                                                       **
+  ** DATA: 28/08/2025                                                                                                     **
+  **************************************************************************************************************************
+-->
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
+    <!-- Metadados do documento -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="favicon.ico">
     <title>Cuidados com Pets</title>
+    <!-- Vincula a folha de estilos CSS externa -->
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+    <!-- Cabeçalho do site -->
     <header id="topo" class="site-header">
         <h1>Cuidados Pets</h1>
         <p>Bem-vindo ao nosso blog sobre cachorros de estimação! Aqui, você encontrará informações e dicas úteis sobre
             como cuidar do seu melhor amigo canino.</p>
+        <!-- Navegação principal -->
         <nav class="main-nav">
             <ul>
                 <li><a href="#cuidados-basicos">Cuidados Básicos</a></li>
@@ -23,14 +37,17 @@
         </nav>
     </header>
 
+    <!-- Conteúdo principal da página -->
     <main class="site-main">
 
+        <!-- Seção da Galeria de Cães -->
         <section id="galeria" class="content-section">
             <h2 class="text-center">Galeria de Cães</h2>
             <button id="btn-galeria">Mostrar Galeria</button>
             <div id="imagens-galeria" class="grade"></div>
         </section>
 
+        <!-- Seção de Cuidados Básicos -->
         <section id="cuidados-basicos" class="content-section">
             <h2>Cuidados básicos com o seu cachorro</h2>
             <ul>
@@ -42,6 +59,7 @@
             </ul>
         </section>
 
+        <!-- Seção de Interações do Usuário -->
         <section id="interacoes-usuario" class="content-section">
 
             <h3>Dica do Dia</h3>
@@ -58,6 +76,7 @@
             <p id="resultado-conversao"></p>
         </section>
 
+        <!-- Seção de Raças de Cachorro -->
         <section id="racas" class="content-section">
             <h2>Raças de cachorro</h2>
             <table>
@@ -73,6 +92,7 @@
             </table>
         </section>
 
+        <!-- Seção de Dicas de Treinamento -->
         <section id="treinamento" class="content-section">
             <h2>Dicas para treinamento de cachorro</h2>
             <ol>
@@ -84,20 +104,21 @@
             </ol>
         </section>
 
-        <!-- Seções dinâmicas adicionadas -->
+        <!-- Seção para voltar ao topo -->
         <section class="content-section text-center">
             <a href="#topo" class="link-voltar">Voltar ao topo</a>
-
         </section>
 
     </main>
 
+    <!-- Rodapé do site -->
     <footer class="site-footer">
         <p class="footer-text">
             &copy; 2025 - Pedro Zeferino da Silva - Programação WEB
         </p>
     </footer>
 
+    <!-- Vincula o script JavaScript externo -->
     <script src="script.js"></script>
 </body>
 

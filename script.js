@@ -1,5 +1,16 @@
+/* 
+  **************************************************************************************************************************
+  ** PROJETO: Cuidados com Pets                                                                                           **
+  ** FICHEIRO: script.js                                                                                                  **
+  ** DESCRIÇÃO: Script para interatividade e manipulação de DOM da página de cuidados com cachorros.                      **
+  ** AUTOR: Pedro Zeferino da Silva                                                                                       **
+  ** DATA: 28/08/2025                                                                                                     **
+  **************************************************************************************************************************
+*/
+
 document.addEventListener('DOMContentLoaded', () => {
     // --- 1. ÚNICA FONTE DE VERDADE ---
+    // Array de objetos representando as raças de cachorros.
     const breeds = [
         {
             name: 'Labrador Retriever',
@@ -38,6 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     ];
 
+    // Array de strings com dicas sobre cuidados com cachorros.
     const tips = [
         'Escove os dentes do seu cachorro 3x por semana.',
         'Evite dar chocolate — é tóxico!',
@@ -46,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'Banhos regulares, escovação dos pelos.',
     ];
 
+    // Array de URLs de imagens para a galeria.
     const galleryImages = [
         'https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/18d0/live/88ff5600-d979-11ef-a5c8-1da73bd59591.jpg.webp',
         'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh30AQKP6mr3Oz3QBLJ7KPVog31LbgMdEwZQ&s',
@@ -54,6 +67,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- 2. RENDERIZAÇÃO DINÂMICA ---
 
+    /**
+     * Renderiza a tabela de raças de cachorros no DOM.
+     */
     function renderBreedTable() {
         const tableBody = document.querySelector('#racas table tbody');
         if (!tableBody) return; // Proteção caso a tabela não exista
@@ -80,6 +96,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- 3. INICIALIZAÇÃO DOS MÓDULOS ---
 
+    /**
+     * Inicializa a galeria de imagens.
+     */
     function initGallery() {
         const galleryBtn = document.getElementById('btn-galeria');
         const galleryContainer = document.getElementById('imagens-galeria');
@@ -100,6 +119,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    /**
+     * Inicializa a funcionalidade de dica do dia.
+     */
     function initDailyTip() {
         const tipBtn = document.getElementById('btn-dica');
         const tipText = document.getElementById('dica-texto');
@@ -112,6 +134,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    /**
+     * Inicializa o filtro de raças.
+     */
     function initBreedFilter() {
         const filterInput = document.getElementById('campo-filtro');
         const resultList = document.getElementById('resultado-raças');
@@ -137,6 +162,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    /**
+     * Inicializa o conversor de medidas.
+     */
     function initConverter() {
         const convertBtn = document.getElementById('btn-converter');
         const cupsInput = document.getElementById('xicaras');
@@ -157,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     // --- 4. EXECUÇÃO ---
-    
+    // Chama todas as funções de inicialização para configurar a página.
     renderBreedTable();
     initGallery();
     initDailyTip();

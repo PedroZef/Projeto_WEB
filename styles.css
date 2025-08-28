@@ -1,3 +1,13 @@
+/* 
+  **************************************************************************************************************************
+  ** PROJETO: Cuidados com Pets                                                                                           **
+  ** FICHEIRO: styles.css                                                                                                 **
+  ** DESCRIÇÃO: Folha de estilos para a página de cuidados com cachorros.                                                 **
+  ** AUTOR: Pedro Zeferino da Silva                                                                                       **
+  ** DATA: 28/08/2025                                                                                                     **
+  **************************************************************************************************************************
+*/
+
 /* 🎨 Variáveis CSS globais para manter consistência nas cores */
 :root {
     --verde-principal: #62ae16;
@@ -9,7 +19,6 @@
 }
 
 /* 🌐 Estilos gerais do corpo da página */
-
 body {
     font-family: 'Segoe UI', sans-serif; /* Fonte suave e legível */
     background-color: var(--cinza-medio); /* Cor de fundo suave */
@@ -89,6 +98,7 @@ body {
 .main-nav a:hover {
     background-color: var(--branco);
     color: var(--preto);
+    transition: background-color 0.3s, color 0.3s;
 }
 
 /* 📄 Conteúdo principal com Grid e destaque visual */
@@ -278,7 +288,7 @@ p.footer-text {
 }
 
 .link-voltar {
-    display: inline-block; 
+    display: inline-block;
     text-decoration: none;
     color: var(--preto);
     font-weight: bold;
